@@ -1,0 +1,6 @@
+{
+  "name": "FocusGuard",
+  "description": "Premium focus management tool featuring a real-time screen-time dashboard, Pomodoro timer, adaptive focus shield app-blocker, interactive gamification XP/streaks, and visual weekly progress reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
